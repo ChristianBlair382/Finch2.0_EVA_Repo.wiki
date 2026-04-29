@@ -21,4 +21,4 @@ The Finch navigates along the walls of a room and records corner coordinates usi
 
 The backend is Flask + Flask-SocketIO, and the frontend is React + Vite + Chart.js. The Finch connects via the BirdBrain Technologies BlueBird Connector desktop app.
 
-![Frontend Web App Example](../WebAppExample.png)
+![Frontend Web App Example](Documentation/WebAppExample.png)
