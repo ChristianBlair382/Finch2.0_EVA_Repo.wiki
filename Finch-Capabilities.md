@@ -1,10 +1,13 @@
 # Finch 2 Capabilities
-	This document serves to remind us of what our Finch robot is capable of doing and how we can apply those capabilities.
+This document serves to remind us of what our Finch robot is capable of doing and how we can apply those capabilities.
 -	distance sensor (up to 275cm)
--	2 light sensors 2
+-	2 light sensors (broken)
 -	infrared line-following sensors (3~12 inch) 
 -	2 micro:bit buttons 
 -	accelerometer (can sense tilt)
+-	compass (broken)
+-	magnetometer (broken)
+-	encoders
 
 ![image](https://github.com/user-attachments/assets/39fcccd1-a492-44ef-ad55-46df3b88a2d9)
 
