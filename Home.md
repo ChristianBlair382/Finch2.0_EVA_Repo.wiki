@@ -2,6 +2,8 @@
 
 Welcome to the Room Mapper project wiki. This project uses a BirdBrain Finch 2.0 robot to autonomously map the perimeter of a room and stream the live map to a React web dashboard.
 
+"Anything is possible" - PID Controller probably
+
 ## Pages
 
 - **[How to Use](How-to-Use)** — Setup, running the system, and using the dashboard.
