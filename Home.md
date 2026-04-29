@@ -9,6 +9,7 @@ Welcome to the Room Mapper project wiki. This project uses a BirdBrain Finch 2.0
 - **[How to Use](How-to-Use)** — Setup, running the system, and using the dashboard.
 - **[Finch Capabilities](Finch-Capabilities)** — Reference for the hardware features the project uses.
 - **[Requirements](Project-Requirements)** — Functional, non-functional, and stretch requirements.
+- **[Development History](Development-History)** — The Agile development of the project
 
 ## Project members
 
